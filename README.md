@@ -1,2 +1,2 @@
 # googlething
-google.com
+www.google.com
